@@ -1,0 +1,19 @@
+# --- Core agent framework ---
+langgraph>=0.2.60,<0.3
+langchain-core>=0.3.30,<0.4
+
+# --- LLM providers (pluggable; Claude is the default) ---
+langchain-anthropic>=0.3.0,<0.4
+
+# --- Tools ---
+tavily-python>=0.5.0,<1.0          # web search (free tier is enough for the demo)
+
+# --- Frontend ---
+streamlit>=1.40,<2.0
+
+# --- Config & utilities ---
+python-dotenv>=1.0,<2.0
+pydantic>=2.9,<3.0
+
+# --- Dev / testing ---
+pytest>=8.0,<9.0
