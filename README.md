@@ -20,6 +20,8 @@ is to demonstrate *system design*: a `StateGraph` of cooperating agents with a
 Supervisor that controls flow, gates quality, and degrades gracefully on
 failure — not a thin wrapper around a single LLM call.
 
+**🔗 Live demo:** https://huggingface.co/spaces/zacharyzhang1002/autoresearch-agent
+
 ---
 
 ## ✨ Highlights
@@ -134,9 +136,9 @@ them.
 
 ## 🛣️ Status
 
-**P0–P8 complete.** Multi-agent backend, Supervisor quality gating, Streamlit UI,
-and the evaluation harness are all built and verified. Remaining: P9 (Hugging
-Face Spaces deploy).
+**Complete (P0–P9).** Multi-agent backend, Supervisor quality gating, Streamlit
+UI, evaluation harness, and Hugging Face Spaces deployment are all built,
+verified, and live. See `DEPLOY.md` for the deployment setup.
 
 ## 📝 License
 
